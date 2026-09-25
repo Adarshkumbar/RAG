@@ -1,0 +1,36 @@
+Machine Learning (ML) is a field of computing where algorithms learn patterns from data to make predictions or generate content, used in tasks like image recognition, language translation, and recommender systems.
+
+ML trains a model—a mathematical relationship learned from data—to perform tasks without explicit programming
+It improves performance through experience, following Tom Mitchell’s classic definition: performance on a task improves with more data.
+Why ML Matters
+Handles complex tasks like speech recognition and medical diagnosis. 
+GeeksforGeeks
+GeeksforGeeks
+Processes large-scale data efficiently for insights and predictions.
+Automates repetitive tasks such as spam filtering and chatbot responses.
+Personalizes user experiences (e.g., Netflix recommendations).
+Improves over time as more data becomes available. 
+GeeksforGeeks
+GeeksforGeeks
+Types of Machine Learning
+Supervised Learning: Learns from labeled data for regression and classification. 
+Google
+Google
+Unsupervised Learning: Finds patterns in unlabeled data (e.g., clustering).
+Reinforcement Learning: Learns actions through rewards.
+Generative AI: Produces new content like text, images, or music. 
+Google
+Google
+How ML Works
+Data Input: Text, images, numbers, etc.
+Algorithms: Mathematical methods to detect patterns.
+Model Training: Adjusting internal parameters to improve predictions.
+Evaluation: Measuring accuracy, precision, recall, etc. 
+GeeksforGeeks
+GeeksforGeeks
++1
+Core ML Concepts
+Regression: Predicting numerical values.
+Classification: Categorizing data.
+Neural Networks: Layers of interconnected nodes for complex pattern learning.
+Overfitting & Generalization: Ensuring models perform well on unseen data
