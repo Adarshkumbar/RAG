@@ -9,4 +9,9 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# Data / vector stores (large binaries, regenerated locally)
 data/pdfs
+data/faiss_index/
+data/vector_store/
+data/for_vectorlessRAG/
